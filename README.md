@@ -12,7 +12,11 @@ Clique no badge acima (ou acesse [este link](https://colab.research.google.com/g
 A primeira célula do notebook baixa os arquivos `Ex1.csv` … `Ex4.csv` direto deste repositório. Se o download não estiver
 disponível (repositório privado, por exemplo), ela abre um botão de upload para você enviar os quatro CSVs manualmente.
 
-Outra forma de abrir: no Colab, **Arquivo → Abrir notebook → GitHub**, cole a URL deste repositório e escolha
+Se o badge não abrir (o nome do branch tem uma barra, e o Colab às vezes se confunde com isso), use este link fixo pelo
+commit: <https://colab.research.google.com/github/guiroselli/exercicioNemec/blob/e9ba648fa37b0cd1a8ef03d2c202176044803519/exercicios_teste_hipoteses.ipynb>
+
+Outra forma de abrir: no Colab, **Arquivo → Abrir notebook → GitHub**, cole a URL deste repositório, marque *Incluir
+repositórios privados* se necessário, escolha o branch `claude/exercicios-arquivos-q2eoqw` e o arquivo
 `exercicios_teste_hipoteses.ipynb`. Ou ainda **Arquivo → Fazer upload de notebook**, enviando o `.ipynb` baixado daqui —
 nesse caso envie também os CSVs pelo painel de arquivos do Colab.
 
